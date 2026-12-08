@@ -1,0 +1,10 @@
+*.o
+*.exe
+*.out
+cozinha
+painel
+estatisticas
+ServerTrd
+trader
+analyst
+ticker
